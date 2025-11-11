@@ -1,0 +1,112 @@
+/* style.css */
+/* --------------------------- */
+/* Desain CRUD Mahasiswa       */
+/* --------------------------- */
+@font-face {
+    font-family: 'arial narrow';
+    src: url('fonts/arialnarrow.ttf') format('truetype');
+}
+
+
+body {
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    background-color: #f3f6fa;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background-color: #8ACE00;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: #8ACE00;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    border-bottom: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #8ACE00;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+form {
+    width: 60%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+input[type="text"], input[type="number"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #8ACE00;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #8ACE00;
+}
+
+.container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    margin: 15px auto;
+    color: #8ACE00;
+    text-decoration: underline;
+}
+
+td:first-child {
+    font-weight: bold;
+}
+
+a.delete {
+    background-color: #dc3545;
+}
+
+a.delete:hover {
+    background-color: #a71d2a;
+}
